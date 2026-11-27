@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Демонстрационная концепция авторского сайта психолога.">
+<title>Вера Ланская — персональный сайт психолога</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">К содержанию</a>
+<header class="mast wrap">
+  <a class="wordmark" href="#top">Вера Ланская<span>Частная практика</span></a>
+  <nav aria-label="Основная навигация">
+    <a href="#about">Обо мне</a><a href="#approach">Подход</a><a href="#sessions">Консультации</a>
+  </nav>
+  <a class="mast-contact" href="#contact">Связаться <span aria-hidden="true">↗</span></a>
+</header>
+<main id="main">
+  <section class="hero wrap" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="eyebrow">Вера Ланская · Психолог</p>
+      <h1 id="hero-title">Услышать<br> <em>себя.</em></h1>
+      <p class="hero-note">Иногда нужно немного тишины, чтобы понять, чего хочется именно вам.</p>
+      <a class="button" href="#contact" data-book>Записаться на встречу <span aria-hidden="true">↗</span></a>
+    </div>
+    <figure class="portrait">
+      <img src="assets/portrait.webp" width="1000" height="1250" alt="Демонстрационный портрет Веры Ланской" fetchpriority="high">
+      <figcaption><span>Демонстрационный проект</span><span>Авторский сайт психолога</span></figcaption>
+    </figure>
+  </section>
+  <section class="wrap split" id="about">
+    <p class="eyebrow marker">Обо мне</p>
+    <div>
+      <h2>Меня зовут Вера.</h2>
+      <div class="reading">
+        <p>В психологию я пришла из интереса к тому, как мы принимаем решения и почему иногда продолжаем жить по правилам, которые давно перестали нам подходить.</p>
+        <p>На консультациях мне важно слышать, как вы сами описываете свой опыт. В разговоре можно сделать паузу, подобрать слова и заметить то, что обычно остаётся за кадром.</p>
+      </div>
+      <p class="fine">Имя, портрет и история специалиста созданы для демонстрации.</p>
+    </div>
+  </section>
+  <section class="approach" id="approach">
+    <div class="wrap split">
+      <p class="eyebrow marker">Мой подход</p>
+      <div>
+        <h2>В вашем темпе.</h2>
+        <dl class="principles">
+          <div><dt>Начинаем с того, что важно вам</dt><dd>На первой встрече обсудим, что привело вас и чего вы ждёте от разговора. Можно начать с конкретной ситуации или просто описать, как вы себя чувствуете.</dd></div>
+          <div><dt>Вместе ищем варианты</dt><dd>Обращаем внимание на повторяющиеся ситуации, ваши реакции и то, какие решения подходят вам сейчас.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+  <section class="wrap split" id="sessions">
+    <p class="eyebrow marker">Консультации</p>
+    <div>
+      <h2>Форматы встреч</h2>
+      <p class="fine">Длительность и цены приведены для примера.</p>
+      <ul class="sessions">
+        <li><div><h3>Первая встреча</h3><p>Онлайн · 50 минут</p></div><span>3 000 ₽</span></li>
+        <li><div><h3>Индивидуальная консультация</h3><p>Онлайн · 60 минут</p></div><span>4 000 ₽</span></li>
+      </ul>
+    </div>
+  </section>
+  <!-- Уберите hidden, когда будут готовы материалы. Добавьте реальные названия, аннотации и ссылки. -->
+  <section class="wrap split" id="publications" hidden>
+    <p class="eyebrow marker">Материалы</p><div><h2>Книги и публикации</h2></div>
+  </section>
+  <section class="contact" id="contact">
+    <div class="wrap split">
+      <p class="eyebrow marker">Контакты</p>
+      <div>
+        <h2>Начнём с разговора?</h2>
+        <p>Если вам близок такой формат, выберите встречу. В демо можно посмотреть, как устроена запись.</p>
+        <button class="button" type="button" data-book hidden>Попробовать запись <span aria-hidden="true">↗</span></button>
+        <noscript><p>Для просмотра сценария записи включите JavaScript.</p></noscript>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="wrap footer"><span>Вера Ланская · Демонстрационный проект</span><a href="#top">Наверх ↑</a></footer>
+<dialog aria-labelledby="booking-title">
+  <form method="dialog" id="booking">
+    <button class="close" type="submit" value="close" formnovalidate aria-label="Закрыть">×</button>
+    <h2 id="booking-title">Запись на встречу</h2>
+    <p>Учебная форма. Выберите формат, чтобы посмотреть следующий шаг.</p>
+    <label for="format">Формат консультации</label>
+    <select id="format" required>
+      <option value="">Выберите формат</option>
+      <option>Первая встреча</option>
+      <option>Индивидуальная консультация</option>
+    </select>
+    <button class="button" type="submit" value="preview">Проверить запись <span aria-hidden="true">↗</span></button>
+    <p class="fine" role="status"></p>
+  </form>
+</dialog>
+</body>
+</html>
